@@ -32,3 +32,8 @@ void game_draw(void)
     pspDebugScreenPrintf("Frames: %u\n\n", frames);
     pspDebugScreenPrintf("Pressiona START para sair.\n");
 }
+
+int game_is_running(void)
+{
+    return running;
+}
