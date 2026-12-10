@@ -1,6 +1,7 @@
 #include <pspkernel.h>
 #include <pspdebug.h>
 #include <pspctrl.h>
+#include <pspdisplay.h>
 #include "game.h"
 
 PSP_MODULE_INFO("SobaUltimato", 0, 1, 0);
