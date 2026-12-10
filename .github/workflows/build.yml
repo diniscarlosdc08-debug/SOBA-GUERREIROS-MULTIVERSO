@@ -18,7 +18,10 @@ jobs:
 
       - name: Compile PSP homebrew
         run: |
+          export PSPSDK="${PSPDEV}/psp/sdk"
+          echo "PSPDEV: $PSPDEV"
           echo "PSPSDK: $PSPSDK"
+          test -f "$PSPSDK/lib/build.mak"
           make clean || true
           make
 
